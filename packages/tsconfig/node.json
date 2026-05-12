@@ -1,0 +1,10 @@
+{
+  "name": "@graft/tsconfig/node",
+  "extends": "./base.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",
+    "lib": ["ES2022"]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@graft/docs",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Graft documentation",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
+    "docs:generate": "typedoc --out api-reference ../sdk/src/index.ts",
+    "lint": "biome lint .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .vitepress/dist"
+  },
+  "devDependencies": {
+    "@graft/tsconfig": "workspace:*",
+    "typedoc": "^0.28.19",
+    "typescript": "^6.0.3",
+    "vitepress": "^1.6.4"
+  }
+}
